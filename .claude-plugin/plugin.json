@@ -1,0 +1,33 @@
+{
+  "name": "dv360-optimizer-skills",
+  "displayName": "DV360 Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "18 draft-only Display & Video 360 optimization skills for programmatic planning, pacing, inventory, creative, measurement, reporting and QA. No account access or campaign changes.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/dv360-optimizer-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Display & Video 360",
+    "DV360",
+    "programmatic display",
+    "programmatic video",
+    "insertion order",
+    "line item",
+    "budget pacing",
+    "frequency cap",
+    "inventory deals",
+    "creative QA",
+    "brand suitability",
+    "Active View",
+    "Floodlight",
+    "CTV",
+    "media reporting",
+    "Automations.app"
+  ]
+}

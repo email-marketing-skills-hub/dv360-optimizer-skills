@@ -1,0 +1,14 @@
+{
+  "name": "automations-dv360-tools",
+  "description": "DV360 Optimizer - Automations.app",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "dv360-optimizer-skills",
+      "source": ".",
+      "description": "18 draft-only Display & Video 360 optimization skills for programmatic planning, pacing, inventory, creative, measurement, reporting and QA. No account access or campaign changes."
+    }
+  ]
+}
